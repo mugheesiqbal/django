@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% extends "master.html" %}
+    {% block title %}
+    Details Of {{mymember.firstname}} {{mymember.lastname}}
+    {% endblock  %}
+</head>
+<body>
+    {% block content%}
+  <h1>{{mymember.firstname}} {{mymember.lastname}}</h1>
+  <p>Phone :{{mymember.phone}}</p>
+  <p>Member Since: {{mymember.joined_date}}</p>
+   <p>Back to <a href="members/">Member</a></p>
+    {% endblock %}
+   <p>Phone NO {{mymember.phone}} {{mymember.joined_date}}</p>
+    <p>Joined Date: {{x.joined_date}}{{x.joined_date}}</p>
+    <p>Back To<a href="/members">Member</a></p>
+</body>
+</html>
